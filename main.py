@@ -1,5 +1,5 @@
 from input_waktu import ambil_waktu
-from timer import mulai_hitung_mundur
+from countdown_timer import mulai_hitung_mundur
 
 def main():
     print("=== PENGHITUNG MUNDUR (COUNTDOWN TIMER) ===")

@@ -29,3 +29,23 @@ git clone https://github.com/lova-anastasya/CheetahGroup.git
 cd CheetahGroup
 python main.py
 ```
+## Project Structure
+
+| File | Role |
+| :--- | :--- |
+| `main.py` | Program entry point that coordinates input and starts the countdown timer |
+| `input_waktu.py` | Prompts for minutes and seconds, validates input, and calculates total seconds |
+| `countdown_timer.py` | Formats remaining time and runs the countdown loop in the terminal |
+| `README.md` | Project overview, setup instructions, usage example, structure, and reasoning |
+
+```mermaid
+flowchart TD
+    A["Start (main.py)"] --> B["Prompt minutes & seconds (input_waktu.py)"]
+    B --> C{"Valid input & total > 0?"}
+    C -- "No" --> D["Show message / prompt again"]
+    D --> B
+    C -- "Yes" --> E["Format & count down each second (countdown_timer.py)"]
+    E --> F["Display remaining time"]
+    F --> G{"Remaining time == 00:00?"}
+    G -- "No" --> E
+    G -- "Yes" --> H["Show finished message & exit"]

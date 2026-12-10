@@ -49,7 +49,7 @@ flowchart TD
     F --> G{"Remaining time == 00:00?"}
     G -- "No" --> E
     G -- "Yes" --> H["Show finished message & exit"]
-
+```
     ## Usage Example
 
 Run the program from the project root:
@@ -67,3 +67,4 @@ Sisa waktu: 00:02
 Sisa waktu: 00:01
 Sisa waktu: 00:00
 Waktu habis!
+```

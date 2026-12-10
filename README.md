@@ -49,21 +49,22 @@ flowchart TD
     F --> G{"Remaining time == 00:00?"}
     G -- "No" --> E
     G -- "Yes" --> H["Show finished message & exit"]
-    ```
+```
+    ## Usage Example
 
-## Solution Reasoning
+Run the program from the project root:
 
-### Problem
-Users running the terminal countdown timer need a clear, reliable way to enter minutes and seconds, catch invalid or zero/negative durations, and watch time count down second by second until completion without crashing or showing confusing output.
+```text
+python main.py
+Masukkan jumlah menit : 0
+Masukkan jumlah detik : 5
 
-### Idea
-Split the countdown timer into focused modules with clear responsibilities—handling input and validation separately from formatting and counting down—coordinated by a single entry point (`main.py`).
-
-### Steps
-1. `main.py` starts the program and calls the input logic to get a valid total duration in seconds.
-2. `input_waktu.py` prompts the user for minutes and seconds, validates the values, and converts them into total seconds (re-prompting or rejecting invalid/non-positive inputs).
-3. `countdown_timer.py` formats remaining seconds as `MM:SS`, prints updates each second, and displays a completion message when finished.
-
-### Reasoning
-- **Separation of concerns:** Keeping input validation, countdown execution, and program flow in separate files makes each module easier to read, test, and maintain.
-- **Clear user feedback:** Validating time values before starting prevents bad durations or crashes during the countdown loop.
+Timer dimulai...
+Sisa waktu: 00:05
+Sisa waktu: 00:04
+Sisa waktu: 00:03
+Sisa waktu: 00:02
+Sisa waktu: 00:01
+Sisa waktu: 00:00
+Waktu habis!
+```

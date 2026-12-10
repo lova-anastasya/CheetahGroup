@@ -49,3 +49,4 @@ flowchart TD
     F --> G{"Remaining time == 00:00?"}
     G -- "No" --> E
     G -- "Yes" --> H["Show finished message & exit"]
+```

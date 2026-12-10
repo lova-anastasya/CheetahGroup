@@ -50,6 +50,7 @@ flowchart TD
     G -- "No" --> E
     G -- "Yes" --> H["Show finished message & exit"]
     ```
+
 ## Usage Example
 
 Run the program from the project root:

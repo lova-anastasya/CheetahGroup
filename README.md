@@ -38,7 +38,7 @@ python main.py
 | `countdown_timer.py` | Formats remaining time and runs the countdown loop in the terminal |
 | `README.md` | Project overview, setup instructions, usage example, structure, and reasoning |
 
-```mermaid
+```mermaid 
 flowchart TD
     A["Start (main.py)"] --> B["Prompt minutes & seconds (input_waktu.py)"]
     B --> C{"Valid input & total > 0?"}
@@ -49,8 +49,7 @@ flowchart TD
     F --> G{"Remaining time == 00:00?"}
     G -- "No" --> E
     G -- "Yes" --> H["Show finished message & exit"]
-    ```
-
+```
 ## Usage Example
 
 Run the program from the project root:
